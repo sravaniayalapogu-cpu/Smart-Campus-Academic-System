@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grades & Examination Module — Smart-Campus Academic System</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-icon">SC</div>
+      <div class="brand-text">
+        <h2>Smart Campus</h2>
+        <p>Academic System</p>
+      </div>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12l9-9 9 9"/><path d="M9 21V9h6v12"/></svg><span>Dashboard</span></a></li>
+      <li><a href="courses.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg><span>Courses</span></a></li>
+      <li><a href="attendance.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg><span>IoT Attendance</span></a></li>
+      <li><a href="grades.html" class="active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/></svg><span>Gradebook</span></a></li>
+      <li><a href="calendar.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg><span>Scheduler</span></a></li>
+      <li><a href="research.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="7" r="4"/><path d="M5.5 21a8.38 8.38 0 0 1 13 0"/></svg><span>Research & Faculty</span></a></li>
+    </ul>
+    <div class="sidebar-footer">
+      <div class="avatar">DR</div>
+      <div class="user-info">
+        <h4>Dr. A. Sharma</h4>
+        <span>System Admin</span>
+      </div>
+    </div>
+  </aside>
+  <main class="main-content">
+    <header class="page-header">
+      <div>
+        <h1>Grades & Examination Module</h1>
+        <p>Manage gradebooks, automated GPA calculations, digital transcripts, and rubrics.</p>
+      </div>
+      <div class="header-actions">
+        <button class="btn btn-outline">Export Report</button>
+        <button class="btn btn-primary" onclick="openModal('gradeModal')">+ Enter Grades</button>
+      </div>
+    </header>
+
+    <section class="grid-2-1">
+      <div class="card">
+        <div class="card-header">
+          <span class="card-title">Gradebook</span>
+          <span class="badge badge-info">Fall 2026</span>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Student</th><th>Course</th><th>Midterm</th><th>Final</th><th>Total</th><th>Grade</th></tr></thead>
+            <tbody id="grades-tbody">
+              <tr><td>Arjun Mehta</td><td>CS-301 AI</td><td>42</td><td>48</td><td>90%</td><td><span class="badge badge-success">A+</span></td></tr>
+              <tr><td>Priya Nair</td><td>CS-301 AI</td><td>39</td><td>46</td><td>85%</td><td><span class="badge badge-success">A</span></td></tr>
+              <tr><td>Rohan Verma</td><td>CS-204 DBMS</td><td>34</td><td>40</td><td>74%</td><td><span class="badge badge-info">B+</span></td></tr>
+              <tr><td>Sneha Reddy</td><td>CS-210 IoT</td><td>44</td><td>47</td><td>91%</td><td><span class="badge badge-success">A+</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header"><span class="card-title">Automated GPA Calculation</span></div>
+        <div class="grid-2" style="margin-bottom:14px; gap:10px;">
+          <div style="background:#f8fafc; padding:12px; border-radius:8px; text-align:center;">
+            <div class="kpi-label">Semester GPA</div>
+            <div style="font-size:20px; font-weight:700; color:#2563eb;" id="sem-gpa">3.84</div>
+          </div>
+          <div style="background:#f8fafc; padding:12px; border-radius:8px; text-align:center;">
+            <div class="kpi-label">Cumulative</div>
+            <div style="font-size:20px; font-weight:700; color:#0f766e;" id="cum-gpa">3.79</div>
+          </div>
+        </div>
+        <div class="list-item"><span class="list-item-title">Exam Scheduling</span><a href="calendar.html" class="card-link">Manage</a></div>
+        <div class="list-item"><span class="list-item-title">Proctoring Controls</span><span class="badge badge-success">Active</span></div>
+      </div>
+    </section>
+
+    <section class="grid-2-1">
+      <div class="card">
+        <div class="card-header">
+          <span class="card-title">Digital Transcripts</span>
+          <a href="#" class="card-link">View All</a>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Student ID</th><th>Program</th><th>Credits</th><th>Status</th></tr></thead>
+            <tbody>
+              <tr><td>SC-2026-0842</td><td>B.Tech CS</td><td>98 / 120</td><td><span class="badge badge-success">Verified</span></td></tr>
+              <tr><td>SC-2026-0849</td><td>B.Tech ECE</td><td>96 / 120</td><td><span class="badge badge-success">Verified</span></td></tr>
+              <tr><td>SC-2026-0854</td><td>B.Tech AI</td><td>100 / 120</td><td><span class="badge badge-warning">Pending</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header"><span class="card-title">Grading Rubrics</span></div>
+        <div class="list-item"><span>A+ (90 - 100%)</span><strong>4.0 pts</strong></div>
+        <div class="list-item"><span>A (80 - 89%)</span><strong>3.7 pts</strong></div>
+        <div class="list-item"><span>B+ (70 - 79%)</span><strong>3.3 pts</strong></div>
+        <div class="list-item"><span>B (60 - 69%)</span><strong>3.0 pts</strong></div>
+      </div>
+    </section>
+  </main>
+<div class="modal-overlay" id="gradeModal">
+  <div class="modal-box">
+    <h3>Enter Student Grade</h3>
+    <form onsubmit="submitGrade(event)">
+      <div class="form-group"><label>Student Name</label><input id="g-name" required placeholder="e.g. Kavya Rao"></div>
+      <div class="form-group"><label>Course</label><input id="g-course" required placeholder="e.g. CS-301 AI"></div>
+      <div class="form-group"><label>Midterm (0-50)</label><input type="number" id="g-midterm" min="0" max="50" required></div>
+      <div class="form-group"><label>Final Exam (0-50)</label><input type="number" id="g-final" min="0" max="50" required></div>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-outline" onclick="closeModal('gradeModal')">Cancel</button>
+        <button type="submit" class="btn btn-primary">Save Grade</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Research & Faculty Management — Smart-Campus Academic System</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-icon">SC</div>
+      <div class="brand-text">
+        <h2>Smart Campus</h2>
+        <p>Academic System</p>
+      </div>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12l9-9 9 9"/><path d="M9 21V9h6v12"/></svg><span>Dashboard</span></a></li>
+      <li><a href="courses.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg><span>Courses</span></a></li>
+      <li><a href="attendance.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg><span>IoT Attendance</span></a></li>
+      <li><a href="grades.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/></svg><span>Gradebook</span></a></li>
+      <li><a href="calendar.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg><span>Scheduler</span></a></li>
+      <li><a href="research.html" class="active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="7" r="4"/><path d="M5.5 21a8.38 8.38 0 0 1 13 0"/></svg><span>Research & Faculty</span></a></li>
+    </ul>
+    <div class="sidebar-footer">
+      <div class="avatar">DR</div>
+      <div class="user-info">
+        <h4>Dr. A. Sharma</h4>
+        <span>System Admin</span>
+      </div>
+    </div>
+  </aside>
+  <main class="main-content">
+    <header class="page-header">
+      <div>
+        <h1>Research & Faculty Management</h1>
+        <p>Track grants, publications, faculty workloads, thesis reviews, and resources.</p>
+      </div>
+      <div class="header-actions">
+        <button class="btn btn-primary" onclick="openModal('grantModal')">+ New Grant Proposal</button>
+      </div>
+    </header>
+
+    <section class="grid-3">
+      <div class="card">
+        <div class="card-header"><span class="card-title">Research Grant Tracking</span></div>
+        <div id="grants-list"><div class="list-item"><span>AI Campus Vision Grant</span><strong>$120,000</strong></div>
+        <div class="list-item"><span>Smart Grid IoT Fund</span><strong>$85,500</strong></div>
+        <div class="list-item"><span>Green Energy Robotics</span><strong>$64,000</strong></div>
+        <div class="list-item"><span class="list-item-title">Total Active Funding</span><strong style="color:#2563eb;">$269,500</strong></div></div>
+      </div>
+
+      <div class="card">
+        <div class="card-header"><span class="card-title">Publications</span></div>
+        <div class="list-item">
+          <div>
+            <div class="list-item-title">Edge-AI Attendance Systems</div>
+            <div class="list-item-sub">IEEE Transactions • 2026</div>
+          </div>
+          <span class="badge badge-info">Published</span>
+        </div>
+        <div class="list-item">
+          <div>
+            <div class="list-item-title">Smart HVAC Optimization</div>
+            <div class="list-item-sub">Elsevier IoT Journal • 2026</div>
+          </div>
+          <span class="badge badge-warning">In Review</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header"><span class="card-title">Faculty Workloads</span></div>
+        <div class="progress-group">
+          <div class="progress-label"><span>Dr. A. Sharma</span><span>85%</span></div>
+          <div class="progress-track"><div class="progress-fill" style="width:85%"></div></div>
+        </div>
+        <div class="progress-group">
+          <div class="progress-label"><span>Prof. R. Kulkarni</span><span>72%</span></div>
+          <div class="progress-track"><div class="progress-fill teal" style="width:72%"></div></div>
+        </div>
+        <div class="progress-group">
+          <div class="progress-label"><span>Dr. M. Iyer</span><span>60%</span></div>
+          <div class="progress-track"><div class="progress-fill navy" style="width:60%"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid-2">
+      <div class="card">
+        <div class="card-header"><span class="card-title">Thesis Reviews</span></div>
+        <div class="list-item">
+          <div>
+            <div class="list-item-title">Autonomous Campus Drone Routing</div>
+            <div class="list-item-sub">Candidate: S. Patel • Advisor: Dr. Sharma</div>
+          </div>
+          <span class="badge badge-success">Approved</span>
+        </div>
+        <div class="list-item">
+          <div>
+            <div class="list-item-title">Federated Learning for Privacy</div>
+            <div class="list-item-sub">Candidate: K. Rao • Advisor: Dr. Iyer</div>
+          </div>
+          <span class="badge badge-warning">Pending</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header"><span class="card-title">Departmental Resource Allocation</span></div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Department</th><th>Lab Space</th><th>Budget</th><th>Status</th></tr></thead>
+            <tbody>
+              <tr><td>Computer Science</td><td>8 Smart Labs</td><td>$140K</td><td><span class="badge badge-success">Allocated</span></td></tr>
+              <tr><td>Electronics & IoT</td><td>5 Smart Labs</td><td>$95K</td><td><span class="badge badge-success">Allocated</span></td></tr>
+              <tr><td>Robotics & AI</td><td>4 Smart Labs</td><td>$110K</td><td><span class="badge badge-info">Active</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+<div class="modal-overlay" id="grantModal">
+  <div class="modal-box">
+    <h3>New Research Grant Proposal</h3>
+    <form onsubmit="submitGrant(event)">
+      <div class="form-group"><label>Grant Title</label><input id="r-title" required placeholder="e.g. Quantum Campus Net"></div>
+      <div class="form-group"><label>Amount (USD)</label><input type="number" id="r-amount" required placeholder="50000"></div>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-outline" onclick="closeModal('grantModal')">Cancel</button>
+        <button type="submit" class="btn btn-primary">Save Grant</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

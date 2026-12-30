@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Portal & Courses — Smart-Campus Academic System</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-icon">SC</div>
+      <div class="brand-text">
+        <h2>Smart Campus</h2>
+        <p>Academic System</p>
+      </div>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12l9-9 9 9"/><path d="M9 21V9h6v12"/></svg><span>Dashboard</span></a></li>
+      <li><a href="courses.html" class="active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg><span>Courses</span></a></li>
+      <li><a href="attendance.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg><span>IoT Attendance</span></a></li>
+      <li><a href="grades.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/></svg><span>Gradebook</span></a></li>
+      <li><a href="calendar.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg><span>Scheduler</span></a></li>
+      <li><a href="research.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="7" r="4"/><path d="M5.5 21a8.38 8.38 0 0 1 13 0"/></svg><span>Research & Faculty</span></a></li>
+    </ul>
+    <div class="sidebar-footer">
+      <div class="avatar">DR</div>
+      <div class="user-info">
+        <h4>Dr. A. Sharma</h4>
+        <span>System Admin</span>
+      </div>
+    </div>
+  </aside>
+  <main class="main-content">
+    <header class="page-header">
+      <div>
+        <h1>Student Portal & Courses</h1>
+        <p>Access active courses, video lectures, digital ID, and academic progress.</p>
+      </div>
+      <div class="header-actions">
+        <button class="btn btn-primary" onclick="openModal('courseModal')">+ Enroll Course</button>
+      </div>
+    </header>
+
+    <section class="grid-4" id="courses-grid">
+      <div class="course-card">
+        <div class="course-thumb">CS-301</div>
+        <div class="course-body">
+          <h3>Course Listings</h3>
+          <p>Browse core computer science, AI, and embedded systems modules.</p>
+          <a href="#" class="btn btn-primary btn-sm">Open Details</a>
+        </div>
+      </div>
+      <div class="course-card">
+        <div class="course-thumb c2">SYLLABUS</div>
+        <div class="course-body">
+          <h3>Syllabi & Guides</h3>
+          <p>Download semester reading materials, lab manuals, and rubrics.</p>
+          <a href="#" class="btn btn-primary btn-sm">View Syllabi</a>
+        </div>
+      </div>
+      <div class="course-card">
+        <div class="course-thumb c3">LECTURES</div>
+        <div class="course-body">
+          <h3>Video Lectures</h3>
+          <p>Stream recorded classroom sessions and smart-board annotations.</p>
+          <a href="#" class="btn btn-primary btn-sm">Watch Now</a>
+        </div>
+      </div>
+      <div class="course-card">
+        <div class="course-thumb c4">TRACKER</div>
+        <div class="course-body">
+          <h3>Submission Tracking</h3>
+          <p>Monitor upcoming assignments, lab reports, and peer reviews.</p>
+          <a href="grades.html" class="btn btn-primary btn-sm">Check Status</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid-2">
+      <div class="card">
+        <div class="card-header">
+          <span class="card-title">Digital Identity</span>
+          <span class="badge badge-success">Verified</span>
+        </div>
+        <div style="display:flex; gap:18px; align-items:center;">
+          <div style="width:76px; height:92px; background:#e2e8f0; border-radius:8px; display:flex; align-items:center; justify-content:center; font-weight:700; color:#475569;">ID</div>
+          <div>
+            <h3 style="font-size:16px; margin-bottom:4px;">Arjun Mehta</h3>
+            <p class="list-item-sub">Student ID: <strong>SC-2026-0842</strong></p>
+            <p class="list-item-sub">Program: B.Tech Computer Science</p>
+            <p class="list-item-sub" style="margin-top:8px;"><span class="badge badge-info">RFID Active</span> <span class="badge badge-teal">Library Access</span></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <span class="card-title">Grade Progress</span>
+          <a href="grades.html" class="card-link">Full Transcript</a>
+        </div>
+        <div class="progress-group">
+          <div class="progress-label"><span>Course Progress</span><span>82%</span></div>
+          <div class="progress-track"><div class="progress-fill" style="width:82%"></div></div>
+        </div>
+        <div class="progress-group">
+          <div class="progress-label"><span>Lab Assignments</span><span>90%</span></div>
+          <div class="progress-track"><div class="progress-fill teal" style="width:90%"></div></div>
+        </div>
+        <div class="progress-group">
+          <div class="progress-label"><span>Overall Credits</span><span>68%</span></div>
+          <div class="progress-track"><div class="progress-fill navy" style="width:68%"></div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+<div class="modal-overlay" id="courseModal">
+  <div class="modal-box">
+    <h3>Enroll / Add New Course</h3>
+    <form onsubmit="submitCourse(event)">
+      <div class="form-group"><label>Course Code</label><input id="c-code" required placeholder="e.g. CS-405"></div>
+      <div class="form-group"><label>Course Title</label><input id="c-title" required placeholder="e.g. Cloud Computing"></div>
+      <div class="form-group"><label>Description</label><input id="c-desc" required placeholder="Short description"></div>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-outline" onclick="closeModal('courseModal')">Cancel</button>
+        <button type="submit" class="btn btn-primary">Save to MongoDB</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
